@@ -1,0 +1,9 @@
+.idea
+__pycache__
+.DS_Store
+/results/*.json
+/analyze/*
+/data/*
+!/data/*.sh
+!/data/*.py
+*bak*
